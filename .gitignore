@@ -1,0 +1,80 @@
+# =====================================================
+# ENTORNO Y VARIABLES SENSIBLES
+# =====================================================
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+.env.local
+.env.*.local
+
+# =====================================================
+# ARCHIVOS DE IA Y DOCUMENTACIÓN SENSIBLE
+# =====================================================
+AGENTS.md
+AGENTS.MD
+CLAUDE.md
+CURSOR.md
+COPILOT.md
+.aider*
+.claude*
+.cursor*
+.github/copilot*
+.codeium*
+.tabnine*
+.sourcegraph*
+
+# =====================================================
+# IDES Y EDITORES
+# =====================================================
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+
+# =====================================================
+# SISTEMA OPERATIVO
+# =====================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# =====================================================
+# LOGS Y TEMPORALES
+# =====================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log
+error_log
+php_error.log
+
+# =====================================================
+# DEPENDENCIAS Y BUILD
+# =====================================================
+/node_modules
+/vendor
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/auth.json
+
+# =====================================================
+# CONFIGURACIÓN LOCAL
+# =====================================================
+Homestead.json
+Homestead.yaml
+.phpstorm.meta.php

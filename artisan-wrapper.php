@@ -1,0 +1,1 @@
+<?php system(\ C:\\\\xampp\\\\php\\\\php.exe artisan \ . implode(\ \, array_slice(, 1)));
